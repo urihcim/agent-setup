@@ -18,7 +18,7 @@ if data.get("tool_name") == "Bash":
         json.dump({"hookSpecificOutput": {
             "hookEventName": "PreToolUse",
             "permissionDecision": "deny",
-            "permissionDecisionReason": "PR 本文に帰属表示を入れないこと。claude-projects-attribution の行と Requested by の行を削除して再実行する。",
+            "permissionDecisionReason": "PR 本文に依頼者の帰属表示（Requested by）を入れないこと。claude-projects-attribution の行と Requested by の行を削除して再実行する。",
         }}, sys.stdout, ensure_ascii=False)
 else:
     body = tool_input.get("body")
